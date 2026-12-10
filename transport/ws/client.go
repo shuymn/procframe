@@ -39,7 +39,7 @@ type Conn struct {
 // It starts internal read and write loops that run until the connection is
 // closed or an error occurs.
 func NewConn(ctx context.Context, ws *websocket.Conn) *Conn {
-	innerCtx, cancel := context.WithCancel(ctx) //nolint:gosec // cancel is stored in Conn and called on disconnect
+	innerCtx, cancel := context.WithCancel(ctx)
 
 	c := &Conn{
 		ws:       ws,

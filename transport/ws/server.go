@@ -244,7 +244,6 @@ func drainAndVerifyEmpty(recvCh <-chan json.RawMessage) bool {
 		return true
 	}
 	_ = extra
-	//nolint:revive // drain remaining messages to avoid goroutine leak
 	for range recvCh {
 	}
 	return false
@@ -381,7 +380,6 @@ func safeCloseRecvCh(ch chan json.RawMessage) {
 func (s *Server) runWriter(ctx context.Context, conn *websocket.Conn, writeCh <-chan []byte) {
 	for data := range writeCh {
 		if wErr := conn.Write(ctx, websocket.MessageText, data); wErr != nil {
-			//nolint:revive // drain channel to unblock sender goroutines
 			for range writeCh {
 			}
 			return
