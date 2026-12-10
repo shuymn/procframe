@@ -12,7 +12,7 @@ import (
 
 // Compile-time assertions.
 var (
-	_ error = (*procframe.StatusError)(nil) //nolint:errcheck // compile-time interface assertion
+	_ error = (*procframe.StatusError)(nil)
 )
 
 func TestStatusError_Error(t *testing.T) {
