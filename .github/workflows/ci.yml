@@ -29,7 +29,7 @@ jobs:
           cache: true
 
       - name: Set up Task
-        uses: shuymn/github-actions/.github/actions/setup-task@f14bcc04557b878856b67a729ab8b9edf86ae1b8 # main
+        uses: shuymn/github-actions/.github/actions/setup-task@7a0ad300b2e9c4a1af04d758a3130e8a845ccda2 # main
 
       - name: Check Go module files
         run: |
@@ -77,7 +77,7 @@ jobs:
           cache: true
 
       - name: Set up Task
-        uses: shuymn/github-actions/.github/actions/setup-task@f14bcc04557b878856b67a729ab8b9edf86ae1b8 # main
+        uses: shuymn/github-actions/.github/actions/setup-task@7a0ad300b2e9c4a1af04d758a3130e8a845ccda2 # main
 
       - name: Run tests
         run: task test
@@ -103,7 +103,7 @@ jobs:
           cache: true
 
       - name: Set up Task
-        uses: shuymn/github-actions/.github/actions/setup-task@f14bcc04557b878856b67a729ab8b9edf86ae1b8 # main
+        uses: shuymn/github-actions/.github/actions/setup-task@7a0ad300b2e9c4a1af04d758a3130e8a845ccda2 # main
 
       - name: Build check
         run: task build:check
